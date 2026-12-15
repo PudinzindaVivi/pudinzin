@@ -18,8 +18,8 @@
     INFINITETAG: 'pudinzindavivi',
 
     // Último dia para pedidos (depois disso o site fecha as encomendas)
-    PRAZO_FINAL: '2026-12-15T23:59:59-03:00',
-    PRAZO_TEXTO: '15/12',
+    PRAZO_FINAL: '2026-12-20T23:59:59-03:00',
+    PRAZO_TEXTO: '20/12',
 
     // Produtos (preço em reais)
     PRODUTOS: [
@@ -74,7 +74,7 @@
     // Perguntas frequentes
     FAQ: [
       { p: 'Qual o tamanho do pudim?', r: 'Cada pudim tem 1 kg e serve de 8 a 10 fatias generosas.' },
-      { p: 'Até quando posso encomendar?', r: 'Até 15/12 ou enquanto houver pudins. A produção de Natal é limitada, então quando acabar, acabou!' },
+      { p: 'Até quando posso encomendar?', r: 'Até 20/12 ou enquanto houver pudins. A produção de Natal é limitada, então quando acabar, acabou!' },
       { p: 'Quando recebo meu pedido?', r: 'Entregas na Região Oceânica de Niterói na quarta-feira, 23/12 (R$ 15,00). Para as demais localidades, a retirada é em Itaipu na quinta-feira, 24/12: você retira ou chama um Uber para buscar.' },
       { p: 'Como funciona o pagamento?', r: 'Para garantir o seu pedido, você paga um sinal de 20% do valor total aqui no site, no Pix ou no cartão. Os 80% restantes você paga no dia da entrega ou da retirada (inclusive se mandar um Uber buscar).' },
       { p: 'Posso parcelar o sinal?', r: 'Sim. No cartão de crédito dá para parcelar o sinal em até 12x, com a taxa da operadora, que varia conforme o número de parcelas. No Pix você paga o valor exato do sinal.' },
